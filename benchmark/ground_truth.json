@@ -1,0 +1,32 @@
+{
+  "large_deletions": [
+    10,
+    48
+  ],
+  "small_indels": [
+    32,
+    48
+  ],
+  "remaining_alleles": 6,
+  "noncontiguous": [
+    23,
+    133
+  ],
+  "exonic_subgroup": [
+    13,
+    23
+  ],
+  "recovered": [
+    133,
+    141
+  ],
+  "unresolved": 8,
+  "conditional_low": [
+    23,
+    141
+  ],
+  "conditional_high": [
+    31,
+    141
+  ]
+}

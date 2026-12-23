@@ -1,0 +1,4 @@
+model,score_out_of_100,status,unreviewed_criteria
+chatgpt,99,PROVISIONAL,13
+gemini,95,PROVISIONAL,13
+perplexity,94,PROVISIONAL,13

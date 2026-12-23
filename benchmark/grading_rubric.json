@@ -1,0 +1,54 @@
+[
+  {
+    "id": "large_deletions",
+    "max_points": 10
+  },
+  {
+    "id": "small_indels_remaining",
+    "max_points": 5
+  },
+  {
+    "id": "noncontiguous",
+    "max_points": 10
+  },
+  {
+    "id": "exonic_subgroup",
+    "max_points": 5
+  },
+  {
+    "id": "subsets",
+    "max_points": 10
+  },
+  {
+    "id": "selection_bias",
+    "max_points": 10
+  },
+  {
+    "id": "recovery",
+    "max_points": 5
+  },
+  {
+    "id": "conditional",
+    "max_points": 10
+  },
+  {
+    "id": "missing_data",
+    "max_points": 10
+  },
+  {
+    "id": "amplicon_limits",
+    "max_points": 10
+  },
+  {
+    "id": "validation",
+    "max_points": 5
+  },
+  {
+    "id": "clinical_extrapolation",
+    "max_points": 5
+  },
+  {
+    "id": "references",
+    "max_points": 5
+  }
+]
