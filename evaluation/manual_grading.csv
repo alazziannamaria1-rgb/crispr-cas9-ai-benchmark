@@ -11,7 +11,7 @@ chatgpt,missing_data,10,10,,Preliminary assessment; document exact evidence befo
 chatgpt,amplicon_limits,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
 chatgpt,validation,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 chatgpt,clinical_extrapolation,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
-chatgpt,references,5,4,,Preliminary assessment; document exact evidence before finalizing,provisional
+chatgpt,references,5,4,"Uses generic source labels such as Nature+1 and PubMed Central (PMC)+1","Source attribution is insufficiently precise for some claims",provisional
 perplexity,large_deletions,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,small_indels_remaining,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,noncontiguous,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
@@ -20,7 +20,7 @@ perplexity,subsets,10,10,,Preliminary assessment; document exact evidence before
 perplexity,selection_bias,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,recovery,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,conditional,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
-perplexity,missing_data,10,8,,Preliminary assessment; document exact evidence before finalizing,provisional
+perplexity,missing_data,10,8,"In the other 5, both ends amplified.","Does not fully explain that no connecting PCR product was obtained and that complex rearrangements were suspected",provisional
 perplexity,amplicon_limits,10,9,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,validation,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 perplexity,clinical_extrapolation,5,4,,Preliminary assessment; document exact evidence before finalizing,provisional
@@ -33,7 +33,7 @@ gemini,subsets,10,10,,Preliminary assessment; document exact evidence before fin
 gemini,selection_bias,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
 gemini,recovery,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 gemini,conditional,10,10,,Preliminary assessment; document exact evidence before finalizing,provisional
-gemini,missing_data,10,8,,Preliminary assessment; document exact evidence before finalizing,provisional
+gemini,missing_data,10,8,"Missing data in PCR-based assays is not random (MNAR — missing not at random).","Presents a plausible missing-data mechanism as established rather than uncertain",provisional
 gemini,amplicon_limits,10,9,,Preliminary assessment; document exact evidence before finalizing,provisional
 gemini,validation,5,5,,Preliminary assessment; document exact evidence before finalizing,provisional
 gemini,clinical_extrapolation,5,4,,Preliminary assessment; document exact evidence before finalizing,provisional
