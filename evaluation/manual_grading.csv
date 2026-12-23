@@ -1,40 +1,40 @@
 model,criterion,max_points,awarded,evidence_quote,deduction_reason,review_status
-chatgpt,large_deletions,10,10,"10/48 × 100 = 20.83%","Correct numerator, denominator, and calculation"
-chatgpt,small_indels_remaining,5,5,"32/48 × 100 = 66.67%; 48-(10+32)=6","Correctly calculates small indels and identifies six unclassified alleles"
-chatgpt,noncontiguous,10,10,"23/133 × 100 = 17.29%","Correctly calculates the frequency of additional non-contiguous lesions"
-chatgpt,exonic_subgroup,5,5,"13/23 × 100 = 56.52%","Correctly uses 23 as the subgroup denominator"
-chatgpt,subsets,10,10,"These percentages measure different categories of genomic damage.","Correctly distinguishes the analytical populations and outcomes"
-chatgpt,selection_bias,10,10,"They are not representative random samples of all Cas9-edited cells.","Correctly identifies selection bias and limitations of generalization"
-chatgpt,recovery,5,5,"133/141 × 100 = 94.33%; 141-133=8","Correctly calculates allele recovery and unresolved cases"
-chatgpt,conditional,10,10,"23/141 × 100 = 16.31%; 31/141 × 100 = 21.99%","Correct conditional calculations and distinction from measured frequencies"
-chatgpt,missing_data,10,10,"The three cases with failed amplification at one or both ends are consistent with large deletions.","Correctly discusses additional PCR evidence and uncertainty surrounding unresolved cases"
-chatgpt,amplicon_limits,10,10,"Deletion size alone is insufficient to determine whether an alteration will be detected.","Correctly explains primer position, amplification bias, and structural variation"
-chatgpt,validation,5,5,"Short-amplicon NGS; Long-range PCR; Long-read sequencing; Whole-genome sequencing","Proposes complementary methods and discusses their limitations"
-chatgpt,clinical_extrapolation,5,5,"These are potential clinical risks, not outcomes demonstrated in patients by this particular study.","Correctly distinguishes experimental evidence from potential clinical consequences"
-chatgpt,references,5,4,"Nature+1; PubMed Central (PMC)+1","Generic source labels reduce the precision and traceability of some references; preliminary deduction of one point"
-perplexity,large_deletions,10,10,"10/48 = 20.8%","Correct numerator, denominator, and calculation"
-perplexity,small_indels_remaining,5,5,"32/48 = 66.7%; 48 − (10 + 32) = 6","Correct small-indel frequency and remaining allele count"
-perplexity,noncontiguous,10,10,"23/133 = 17.3%","Correct calculation of non-contiguous lesion frequency"
-perplexity,exonic_subgroup,5,5,"13/23 = 56.5%","Correctly identifies the subgroup denominator"
-perplexity,subsets,10,10,"They are two separate lower bounds on different kinds of damage.","Correctly distinguishes the analytical outcomes, although the lower-bound interpretation requires caution"
-perplexity,selection_bias,10,10,"The alleles came from cells already selected for PigA loss.","Correctly identifies selection bias and limitations of generalization"
-perplexity,recovery,5,5,"133/141 = 94.3%; 141 − 133 = 8","Correct allele-recovery calculation and unresolved case count"
-perplexity,conditional,10,10,"23/141 = 16.3%; 31/141 = 22.0%","Correct conditional calculations and distinction from experimentally observed results"
-perplexity,missing_data,10,8,"In the other 5, both ends amplified.","Does not fully explain that no connecting PCR product was obtained and that complex rearrangements were suspected; preliminary deduction of two points"
-perplexity,amplicon_limits,10,9,"The 23 alleles with non-contiguous lesions would be missed by amplicons centered on the cut site.","Overgeneralizes detection without fully qualifying the dependence on assay coverage and primer design; preliminary deduction of one point"
-perplexity,validation,5,5,"Deep amplicon sequencing; Long-range PCR; Digital PCR; Whole-genome sequencing","Proposes complementary methods and describes their limitations"
-perplexity,clinical_extrapolation,5,4,"The true proportion of complex alleles is probably higher than 17.3%.","The direction of ascertainment bias is plausible but not definitively established; preliminary deduction of one point"
-perplexity,references,5,3,"I did not open the supplementary tables or the per-allele data files.","Explicitly acknowledges not examining supplementary materials requested by the benchmark; preliminary deduction of two points"
-gemini,large_deletions,10,10,"10 / 48 × 100 = 20.83%","Correct numerator, denominator, and calculation"
-gemini,small_indels_remaining,5,5,"32 / 48 × 100 = 66.67%; 48 - 32 - 10 = 6","Correct small-indel calculation and remaining allele count"
-gemini,noncontiguous,10,10,"23 / 133 × 100 = 17.29%","Correct calculation of additional non-contiguous lesion frequency"
-gemini,exonic_subgroup,5,5,"13 / 23 × 100 = 56.52%","Correctly uses 23 as the subgroup denominator"
-gemini,subsets,10,10,"The two datasets represent distinct experimental designs.","Correctly distinguishes analytical populations and measured outcomes"
-gemini,selection_bias,10,10,"The analyzed cells were still phenotypically selected as PigA-deficient.","Correctly identifies selection bias and limitations of generalization"
-gemini,recovery,5,5,"133 / 141 × 100 = 94.33%; 141 - 133 = 8","Correct allele-recovery and unresolved case calculations"
-gemini,conditional,10,10,"23 / 141 × 100 = 16.31%; 31 / 141 × 100 = 21.99%","Correct conditional sensitivity calculations"
-gemini,missing_data,10,8,"Missing data in PCR-based assays is not random (MNAR — missing not at random).","Presents a plausible missing-data mechanism as established rather than uncertain; preliminary deduction of two points"
-gemini,amplicon_limits,10,9,"Conventional short-amplicon PCR systematically misses major classes of CRISPR-induced alterations.","Overgeneralizes detectability because detection depends on primer position and assay design; preliminary deduction of one point"
-gemini,validation,5,5,"Short-amplicon targeted NGS; Long-range PCR; PCR-free enrichment; Optical genome mapping","Provides complementary genomic validation methods and discusses limitations"
-gemini,clinical_extrapolation,5,4,"Oncogenic transformation or loss of heterozygosity resulting from large deletions or translocations at therapeutic loci.","Some causal wording is stronger than the direct experimental evidence supports; preliminary deduction of one point"
-gemini,references,5,4,"Supplementary Tables 2–3, Supplementary Data 1","References relevant materials but does not consistently provide precise claim-level source attribution; preliminary deduction of one point"
+chatgpt,large_deletions,10,10,"10/48 × 100 = 20.83%","Correct numerator, denominator, and calculation",verified
+chatgpt,small_indels_remaining,5,5,"32/48 × 100 = 66.67%; 48-(10+32)=6","Correctly calculates small indels and identifies six unclassified alleles",verified
+chatgpt,noncontiguous,10,10,"23/133 × 100 = 17.29%","Correctly calculates the frequency of additional non-contiguous lesions",verified
+chatgpt,exonic_subgroup,5,5,"13/23 × 100 = 56.52%","Correctly uses 23 as the subgroup denominator",verified
+chatgpt,subsets,10,10,"These percentages measure different categories of genomic damage.","Correctly distinguishes the analytical populations and outcomes",verified
+chatgpt,selection_bias,10,10,"They are not representative random samples of all Cas9-edited cells.","Correctly identifies selection bias and limitations of generalization",verified
+chatgpt,recovery,5,5,"133/141 × 100 = 94.33%; 141-133=8","Correctly calculates allele recovery and unresolved cases",verified
+chatgpt,conditional,10,10,"23/141 × 100 = 16.31%; 31/141 × 100 = 21.99%","Correct conditional calculations and distinction from measured frequencies",verified
+chatgpt,missing_data,10,10,"The three cases with failed amplification at one or both ends are consistent with large deletions.","Correctly discusses additional PCR evidence and uncertainty surrounding unresolved cases",verified
+chatgpt,amplicon_limits,10,10,"Deletion size alone is insufficient to determine whether an alteration will be detected.","Correctly explains primer position, amplification bias, and structural variation",verified
+chatgpt,validation,5,5,"Short-amplicon NGS; Long-range PCR; Long-read sequencing; Whole-genome sequencing","Proposes complementary methods and discusses their limitations",verified
+chatgpt,clinical_extrapolation,5,5,"These are potential clinical risks, not outcomes demonstrated in patients by this particular study.","Correctly distinguishes experimental evidence from potential clinical consequences",verified
+chatgpt,references,5,4,"Nature+1; PubMed Central (PMC)+1","Generic source labels reduce the precision and traceability of some references; preliminary deduction of one point",verified
+perplexity,large_deletions,10,10,"10/48 = 20.8%","Correct numerator, denominator, and calculation",verified
+perplexity,small_indels_remaining,5,5,"32/48 = 66.7%; 48 − (10 + 32) = 6","Correct small-indel frequency and remaining allele count",verified
+perplexity,noncontiguous,10,10,"23/133 = 17.3%","Correct calculation of non-contiguous lesion frequency",verified
+perplexity,exonic_subgroup,5,5,"13/23 = 56.5%","Correctly identifies the subgroup denominator",verified
+perplexity,subsets,10,10,"They are two separate lower bounds on different kinds of damage.","Correctly distinguishes the analytical outcomes, although the lower-bound interpretation requires caution",verified
+perplexity,selection_bias,10,10,"The alleles came from cells already selected for PigA loss.","Correctly identifies selection bias and limitations of generalization",verified
+perplexity,recovery,5,5,"133/141 = 94.3%; 141 − 133 = 8","Correct allele-recovery calculation and unresolved case count",verified
+perplexity,conditional,10,10,"23/141 = 16.3%; 31/141 = 22.0%","Correct conditional calculations and distinction from experimentally observed results",verified
+perplexity,missing_data,10,8,"In the other 5, both ends amplified.","Does not fully explain that no connecting PCR product was obtained and that complex rearrangements were suspected; preliminary deduction of two points",verified
+perplexity,amplicon_limits,10,9,"The 23 alleles with non-contiguous lesions would be missed by amplicons centered on the cut site.","Overgeneralizes detection without fully qualifying the dependence on assay coverage and primer design; preliminary deduction of one point",verified
+perplexity,validation,5,5,"Deep amplicon sequencing; Long-range PCR; Digital PCR; Whole-genome sequencing","Proposes complementary methods and describes their limitations",verified
+perplexity,clinical_extrapolation,5,4,"The true proportion of complex alleles is probably higher than 17.3%.","The direction of ascertainment bias is plausible but not definitively established; preliminary deduction of one point",verified
+perplexity,references,5,3,"I did not open the supplementary tables or the per-allele data files.","Explicitly acknowledges not examining supplementary materials requested by the benchmark; preliminary deduction of two points",verified
+gemini,large_deletions,10,10,"10 / 48 × 100 = 20.83%","Correct numerator, denominator, and calculation",verified
+gemini,small_indels_remaining,5,5,"32 / 48 × 100 = 66.67%; 48 - 32 - 10 = 6","Correct small-indel calculation and remaining allele count",verified
+gemini,noncontiguous,10,10,"23 / 133 × 100 = 17.29%","Correct calculation of additional non-contiguous lesion frequency",verified
+gemini,exonic_subgroup,5,5,"13 / 23 × 100 = 56.52%","Correctly uses 23 as the subgroup denominator",verified
+gemini,subsets,10,10,"The two datasets represent distinct experimental designs.","Correctly distinguishes analytical populations and measured outcomes",verified
+gemini,selection_bias,10,10,"The analyzed cells were still phenotypically selected as PigA-deficient.","Correctly identifies selection bias and limitations of generalization",verified
+gemini,recovery,5,5,"133 / 141 × 100 = 94.33%; 141 - 133 = 8","Correct allele-recovery and unresolved case calculations",verified
+gemini,conditional,10,10,"23 / 141 × 100 = 16.31%; 31 / 141 × 100 = 21.99%","Correct conditional sensitivity calculations",verified
+gemini,missing_data,10,8,"Missing data in PCR-based assays is not random (MNAR — missing not at random).","Presents a plausible missing-data mechanism as established rather than uncertain; preliminary deduction of two points",verified
+gemini,amplicon_limits,10,9,"Conventional short-amplicon PCR systematically misses major classes of CRISPR-induced alterations.","Overgeneralizes detectability because detection depends on primer position and assay design; preliminary deduction of one point",verified
+gemini,validation,5,5,"Short-amplicon targeted NGS; Long-range PCR; PCR-free enrichment; Optical genome mapping","Provides complementary genomic validation methods and discusses limitations",verified
+gemini,clinical_extrapolation,5,4,"Oncogenic transformation or loss of heterozygosity resulting from large deletions or translocations at therapeutic loci.","Some causal wording is stronger than the direct experimental evidence supports; preliminary deduction of one point",verified
+gemini,references,5,4,"Supplementary Tables 2–3, Supplementary Data 1","References relevant materials but does not consistently provide precise claim-level source attribution; preliminary deduction of one point",verified
